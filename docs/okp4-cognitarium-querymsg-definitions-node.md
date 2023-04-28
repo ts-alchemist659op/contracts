@@ -4,7 +4,7 @@
 undefined#/query/definitions/Node
 ```
 
-
+Represents either an IRI (named node) or a blank node.
 
 | Abstract            | Extensible | Status         | Identifiable            | Custom Properties | Additional Properties | Access Restrictions | Defined In                                                                     |
 | :------------------ | :--------- | :------------- | :---------------------- | :---------------- | :-------------------- | :------------------ | :----------------------------------------------------------------------------- |
