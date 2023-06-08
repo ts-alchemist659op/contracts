@@ -17,3 +17,14 @@ merged type ([Details](okp4-objectarium-instantiatemsg-properties-pagination.md)
 all of
 
 *   [Untitled undefined type in okp4-objectarium](okp4-objectarium-instantiatemsg-properties-pagination-allof-0.md "check type definition")
+
+## pagination Default Value
+
+The default value is:
+
+```json
+{
+  "default_page_size": 10,
+  "max_page_size": 30
+}
+```
