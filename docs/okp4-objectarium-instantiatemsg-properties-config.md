@@ -26,7 +26,8 @@ The default value is:
 {
   "accepted_compression_algorithms": [
     "passthrough",
-    "snappy"
+    "snappy",
+    "lzma"
   ],
   "hash_algorithm": "sha256"
 }
